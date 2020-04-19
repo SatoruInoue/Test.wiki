@@ -35,6 +35,11 @@
 - calculatorResult = session.FindElementByAccessibilityId("CalculatorResults");
 - Assert.IsNotNull(calculatorResult);
 
+# Clear
+
+- session.FindElementByName("クリア").Click();
+- Assert.AreEqual("0", GetCalculatorResultText());
+
 # GetCalculatorResultText
 
 - return calculatorResult.Text.Replace("表示は ", string.Empty).Replace(" です", string.Empty).Trim();
