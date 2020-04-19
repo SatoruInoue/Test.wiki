@@ -8,4 +8,7 @@ namespace:CalculatorTest
 | Setup | | |
 | TearDown | | |
 
+| | |
+| -- | -- |
+| [[ScenarioStandard]]| 子クラス |
 
