@@ -12,8 +12,8 @@
 
 # Addition
 
-session.FindElementByName("1").Click();
-Assert.AreEqual("8", GetCalculatorResultText());
+- session.FindElementByName("1").Click();
+- Assert.AreEqual("8", GetCalculatorResultText());
 
 
 
