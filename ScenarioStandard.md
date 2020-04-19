@@ -37,9 +37,4 @@
 
 # GetCalculatorResultText
 
-- 引数
- - なし
-- 戻り値
- - string 
-- 処理
- - return calculatorResult.Text.Replace("表示は ", string.Empty).Replace(" です", string.Empty).Trim();
+- return calculatorResult.Text.Replace("表示は ", string.Empty).Replace(" です", string.Empty).Trim();
