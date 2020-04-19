@@ -4,7 +4,8 @@
 | header| | WindowsElement|
 | calculatorResult| | WindowsElement|
 | Addition| | |
-| | | |
+| Clear| | |
+| GetCalculatorResultText | 表示は〇〇 です| string|
 
 | | |
 | -- | -- |
@@ -34,3 +35,11 @@
 - calculatorResult = session.FindElementByAccessibilityId("CalculatorResults");
 - Assert.IsNotNull(calculatorResult);
 
+# GetCalculatorResultText
+
+- 引数
+ - なし
+- 戻り値
+ - string 
+- 処理
+ - return calculatorResult.Text.Replace("表示は ", string.Empty).Replace(" です", string.Empty).Trim();
