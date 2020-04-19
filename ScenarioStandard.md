@@ -6,6 +6,9 @@
 | Addition| | |
 | | | |
 
+| | |
+| -- | -- |
+| [[CalculatorSession]] | 親クラス|
 
 # Addition
 
