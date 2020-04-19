@@ -6,11 +6,16 @@
 | | | |
 
 # 要素の操作
-click sendKeys getAttribute 
 - WindowsElement comboBox = windowsDriver.findElementByName("コンボボックス");
 - comboBox.click(); // コンボボックスをクリックしてドロップダウンを表示
 - WindowsElement item = windowsDriver.findElementByName("アイテム");
 - item.click(); // 選択したいアイテムをクリック
+
+# 
+- WindowsElement comboBox = windowsDriver.findElementByName("コンボボックス");
+- comboBox.Text
+- comboBox.Displayed
+ 
 
 # 要素の作成
 - WindowsElement comboBox = windowsDriver.findElementByName("コンボボックス");
