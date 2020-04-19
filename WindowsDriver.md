@@ -12,6 +12,7 @@ click sendKeys getAttribute
 - WindowsElement item = windowsDriver.findElementByName("アイテム");
 - item.click(); // 選択したいアイテムをクリック
 
+# 要素の作成
 - WindowsElement comboBox = windowsDriver.findElementByName("コンボボックス");
 - comboBox.click(); // コンボボックスをクリックしてドロップダウンを表示
 - WindowsElement item = windowsDriver.findElementByName("アイテム");
